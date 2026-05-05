@@ -1,0 +1,2 @@
+# miniproject
+inventory managment system  
